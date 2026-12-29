@@ -1,0 +1,18 @@
+{
+  "name": "typetest",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @typetest/web",
+    "build": "npm run build --workspace @typetest/web",
+    "lint": "npm run lint --workspace @typetest/web",
+    "test": "npm run test --workspace @typetest/web",
+    "db:validate": "prisma validate"
+  },
+  "devDependencies": {
+    "prisma": "^7.10.1"
+  }
+}
